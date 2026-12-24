@@ -9,14 +9,15 @@ CVS.add({
     { t: "c", id: "C-C1", title: "Prokaryotic lac Operon & Catabolite Repression", src: "Control of Gene Expression slides p.4–17",
       html: CVS.fig("c-lacop", "Structural genes lacZ, lacY, lacA regulated negatively by the operator-binding protein", "ge5", 7) +
             CVS.fig("c-cap", "Positive transcriptional boost when glucose drops and cyclic AMP rises", "ge5", 14) },
-    { t: "q", id: "C1", src: "AC82 draft", core: true, keep: true,
-      q: "E. coli cultured in Broth A (100 g lactose + 100 g glucose → galactose = 0) vs Broth C (100 g lactose + 0 g glucose → galactose = 11). Which action in Broth A is DIFFERENT from Broth C?",
+    { t: "q", id: "C1", src: "AC82", core: true, keep: true,
+      q: "In an experiment, equal amounts of <i>Escherichia coli</i> were introduced into three broths with different solutions: Broth A (100 g of lactose and 100 g of glucose), Broth B (100 g of glucose), and Broth C (100 g of lactose). The broth was left over for 24 hours. After that, the amounts glucose, galactose, and lactose were measured and recorded in the following table. Which of the following best explains why lactose was not metabolized in broth A but was metabolized in broth C?",
+      fig: CVS.fig("c-ac82broth", "Sugars left in each broth after 24 hours, from the AC82 paper", "ac82", 17),
       o: [
-        "Binding of lactose to lac repressor",
-        "Binding of lac repressor to operator",
+        "Repressor binds to the operator",
+        "Increased alpha-galactosidase production",
         "Decreased adenylate cyclase activity",
-        "Increased lac operon transcription",
-        "Increased β-galactosidase synthesis"
+        "Decreased beta-galactosidase activity",
+        "Increased catabolite activator protein (CAP) activity"
       ],
       a: 2,
       ex: "Both Broth A and Broth C contain lactose (allolactose inactivates the lac repressor in both!). The key difference is high glucose in Broth A, which inhibits adenylate cyclase → low cAMP → no CAP-cAMP binding → catabolite repression keeps lacZ (β-galactosidase) low (GE V slides p.13–16)." },
@@ -34,16 +35,16 @@ CVS.add({
       ],
       a: 0,
       ex: "Hypermethylation of cytosine bases in promoter CpG islands silences gene transcription epigenetically (without altering the DNA sequence) by blocking transcription factors and recruiting histone deacetylases (GE V slides p.28–29)." },
-    { t: "q", id: "C3", src: "AC82 draft", core: true, keep: true,
-      q: "อะไรทำให้การ transcription ดีขึ้น / เพิ่ม transcription <span class=\"muted\">(Which chromatin modification loosens nucleosomes to INCREASE gene transcription?)</span>",
+    { t: "q", id: "C3", src: "AC82", core: true, keep: true,
+      q: "Which mechanism increases transcription?",
       o: [
+        "mRNA degradation",
+        "DNA methylation",
         "Histone acetylation",
-        "DNA methylation at CpG islands",
-        "Histone deacetylation (HDAC)",
-        "Heterochromatin condensation"
+        "Histone deacetylation",
+        "Alternative splicing"
       ],
-      a: 0,
-      flag: "AC82 draft recalled 'เพิ่ม transcription → histone acetylation'; distractors B–D added from GE V slides p.26–29.",
+      a: 2,
       ex: "Histone acetyltransferases (HATs) add acetyl groups to positively charged lysine tails on histones, neutralizing their charge and weakening histone–DNA attraction to open chromatin (euchromatin) for transcription (GE V slide p.27)." },
 
     { t: "c", id: "C-C3", title: "Post-Transcriptional Control: Alternative Splicing & RNA Editing", src: "Control of Gene Expression slides p.32–37",
@@ -59,17 +60,17 @@ CVS.add({
       ],
       a: 0,
       ex: "Alternative splicing selects different combinations of exons from the same primary transcript (e.g., α-tropomyosin in striated muscle, smooth muscle, and brain), generating multiple tissue-specific protein isoforms from one gene (GE V slide p.34)." },
-    { t: "q", id: "C5", src: "AC82 draft", core: false, keep: true,
-      q: "CFTR mutate แล้ว degrade เร็ว เกิดจากกลไกไหน <span class=\"muted\">(A mutated CFTR transcript is rapidly eliminated before making truncated protein — which post-transcriptional control level is this?)</span>",
+    { t: "q", id: "C5", src: "AC82", core: false, keep: true,
+      q: "Which mechanism explains why a mutant CFTR degrades quickly?",
       o: [
-        "mRNA degradation (control of mRNA stability / decay)",
-        "DNA methylation at CpG islands",
+        "mRNA degradation",
+        "DNA methylation",
         "Histone acetylation",
-        "Catabolite repression"
+        "Histone deacetylation",
+        "Alternative splicing"
       ],
       a: 0,
-      flag: "AC82 draft recalled 'CFTR mutate degrade เร็ว กลไกไหน → mRNA degradation (vs DNA methylation / histone acetylation)'; distractors adapted from GE V slides p.28, 38–40.",
-      ex: "Rapid elimination of defective or mutant transcripts (e.g., nonsense-mediated mRNA decay) acts at the level of mRNA stability / mRNA degradation in the cytoplasm (GE V slides p.38–40)." },
+      ex: "Fast loss of a defective transcript is control at the level of mRNA degradation (decay) in the cytoplasm (GE V slides p.39–40). DNA methylation and histone changes act on transcription, and alternative splicing changes which exons are kept." },
 
     { t: "c", id: "C-C4", title: "mRNA Stability & Iron Regulation (IRE-BP: Ferritin vs TfR)", src: "Control of Gene Expression slides p.38–46",
       html: CVS.fig("c-tfr", "3'-UTR hairpin protection stabilizing uptake receptor transcript when iron is scarce", "ge5", 41) +

@@ -78,7 +78,7 @@
   };
   var KIN_CASES = [
     { k: 'ac81', b: 'AC81 E8 ([E]=3)', src: 'AC81 Ch II Q3 · [S]=10→1500, [S]=1000→2970, [E]=3 mM', v: { vmax: 3000, et: 3, km: 10 } },
-    { k: 'ac82', b: 'AC82 E9 ([E]=5)', src: 'AC82 draft Ch 2 · same table with [E]=5 mM', v: { vmax: 3000, et: 5, km: 10 } },
+    { k: 'ac82', b: 'AC82 E9 ([E]=5)', src: 'AC82 Ch 2 · same table with [E]=5 mM', v: { vmax: 3000, et: 5, km: 10 } },
     { k: 'hk', b: 'Hexokinase (low Km)', src: 'Enzyme slides p.18, 42 · high glucose affinity', v: { vmax: 200, et: 1, km: 0.1 } },
     { k: 'gk', b: 'Glucokinase (high Km)', src: 'Enzyme slides p.42 · liver glucose sensor', v: { vmax: 2400, et: 2, km: 10 } }
   ];
@@ -117,7 +117,7 @@
   /* ================= 2. TRANSPORT: Membrane Transport Classifier (B-C2) ================= */
   addRouteMap('transport', {
     title: 'Membrane Transport &amp; Clinical Toxins Classifier',
-    src: 'Membrane Pt.2 p.2–33 · Case 1 · AC81 B3, B4, B6 · AC82 B5, B7',
+    src: 'Membrane Pt.2 p.2–33 · Case 1 · AC81 B3, B4, B6 · AC82 B5',
     hint: 'Click a box or pick an exam case to trace ATP requirement, direction, and transporter.',
     idle: 'Ask two questions first: (1) Downhill or uphill? (2) Does it directly split ATP, ride a Na⁺ gradient, or open a passive pore?',
     dxLabel: 'Transport type',
@@ -145,7 +145,7 @@
       pas: { h: '② Passive transport', b: ['Small nonpolar molecules cross bilayer directly', 'Ions and polar glucose need channels or uniport carriers'], th: 'สารมีขั้ว/ไอออนต้องอาศัย channel หรือ carrier (facilitated)' },
       act: { h: '② Active transport', b: ['Primary = directly hydrolyzes ATP', 'Secondary = borrows Na⁺ gradient built by Na⁺/K⁺-ATPase'], th: '\n- Primary ใช้ ATP ตรงๆ\n- Secondary อาศัยแรง Na⁺ ที่ Na⁺/K⁺-ATPase ปั๊มไว้' },
       simp: { h: 'Simple diffusion', b: ['O₂, CO₂, N₂, steroid hormones, ethanol — linear rate, no saturation'], th: 'แพร่ผ่านชั้นไขมันโดยตรง ไม่ต้องใช้โปรตีน' },
-      fac: { h: 'Facilitated diffusion', b: ['Channels: voltage-gated Na⁺ (blocked by TTX, AC81 B6) &amp; CFTR Cl⁻ uniport (Cholera, AC82 B7)', 'Carriers: basolateral GLUT2 uniport (AC81 B4 / AC82 B5)'], th: '\n- TTX ปิด Na⁺ channel\n- Cholera เปิด CFTR Cl⁻ uniport\n- GLUT2 ส่งกลูโคสเข้าเลือด' },
+      fac: { h: 'Facilitated diffusion', b: ['Channels: voltage-gated Na⁺ (blocked by TTX, AC81 B6) &amp; CFTR Cl⁻ uniport (Cholera, Case 1 B7)', 'Carriers: basolateral GLUT2 uniport (AC81 B4 / AC82 B5)'], th: '\n- TTX ปิด Na⁺ channel\n- Cholera เปิด CFTR Cl⁻ uniport\n- GLUT2 ส่งกลูโคสเข้าเลือด' },
       prim: { h: 'Primary active transport', b: ['Na⁺/K⁺-ATPase (3 Na⁺ out / 2 K⁺ in) &amp; gastric H⁺/K⁺-ATPase (blocked by omeprazole, AC81 B3)'], th: 'Omeprazole ยับยั้ง H⁺/K⁺-ATPase = primary active antiport' },
       sec: { h: 'Secondary active transport', b: ['Apical intestinal SGLT1 (2 Na⁺ + 1 glucose symport) — basis of Oral Rehydration Salt (ORS)'], th: 'SGLT1 ด้าน apical ดึง Na⁺ พร้อม glucose เข้าเซลล์ (กลไก ORS)' }
     },
@@ -165,10 +165,10 @@
         ['pas', 'fac', 'Charged Na⁺ ions cross through voltage-gated Na⁺ channels (no ATP consumed).'],
         ['fac', '', 'Tetrodotoxin plugs voltage-gated Na⁺ channels → blocks <b>facilitated diffusion</b> &amp; action potentials (AC81 B6).']
       ] },
-      cholera: { b: 'Cholera CFTR (AC82 B7)', src: 'AC82 draft · Case 1', dx: ['cAMP ↑↑ opens apical CFTR', 'Downhill Cl⁻ efflux', 'Cl⁻ uniport → secretory diarrhea'], s: [
+      cholera: { b: 'Cholera CFTR (Case 1 B7)', src: 'Case 1', dx: ['cAMP ↑↑ opens apical CFTR', 'Downhill Cl⁻ efflux', 'Cl⁻ uniport → secretory diarrhea'], s: [
         ['t0', 'pas', 'PKA phosphorylates apical CFTR, letting intracellular Cl⁻ flow out DOWN its electrochemical gradient.'],
         ['pas', 'fac', 'CFTR is an ATP-gated anion channel mediating passive single-solute flow.'],
-        ['fac', '', 'Cholera locks open <b>CFTR Cl⁻ uniport</b>, pulling Na⁺ + H₂O into the gut lumen (AC82 B7).']
+        ['fac', '', 'Cholera locks open <b>CFTR Cl⁻ uniport</b>, pulling Na⁺ + H₂O into the gut lumen (Case 1 B7).']
       ] }
     }
   });
@@ -176,7 +176,7 @@
   /* ================= 3. REPAIR: DNA Damage → Repair Pathway (G-C4) ================= */
   addRouteMap('repair', {
     title: 'DNA Damage &amp; Repair Pathway Selector',
-    src: 'Gene Expression II p.20–28 · AC81 G6 · AC82 G7, G9',
+    src: 'Gene Expression II p.20–28 · AC81 G6 · AC82 G9',
     hint: 'Click any box or pick a DNA lesion / exam case to match the exact repair pathway.',
     idle: 'First check whether ONE strand or BOTH strands are broken; for double-strand breaks, check cell-cycle phase (S/G2 = HR vs G1 = NHEJ).',
     dxLabel: 'Repair pathway',
@@ -205,7 +205,7 @@
       r0: { h: '① Lesion severity check', b: ['Intact opposite strand = single-strand repair (BER / NER / MMR)', 'Both backbones broken = double-strand break (HR / NHEJ)'], th: 'แยกก่อนว่าพัง 1 สาย (BER/NER/MMR) หรือขาด 2 สายพร้อมกัน (HR/NHEJ)' },
       ssb: { h: '② Single-strand lesion types', b: ['Non-bulky single base (deamination, depurination, oxidation) → BER', 'Helix-distorting bulky adduct / UV dimer → NER', 'Post-replication mispair → MMR'], th: '\n- เบสเดียว = BER\n- ก้อนใหญ่/UV = NER\n- ใส่เบสผิดตอนจำลอง = MMR' },
       dsb: { h: '② Double-strand break (DSB)', b: ['Caused by ionizing radiation (X-rays, γ-rays) or collapsed forks', 'S/G2 has an intact sister chromatid → HR; G1 lacks one → NHEJ'], th: 'รังสีไอออไนซ์ทำให้ขาด 2 สาย → ซ่อม:\n- ใน S/G2 ใช้ HR\n- ใน G1 ใช้ NHEJ' },
-      ber: { h: 'Base Excision Repair (BER)', b: ['DNA glycosylase removes damaged base → AP endonuclease cuts backbone → Pol + ligase fill', 'Repairs deamination (G→A, AC81 G6) and depurination AP sites (AC82 G7)'], th: 'ซ่อม deamination (AC81 G6) และ depurination / AP site (AC82 G7)' },
+      ber: { h: 'Base Excision Repair (BER)', b: ['DNA glycosylase removes damaged base → AP endonuclease cuts backbone → Pol + ligase fill', 'Repairs deamination (G→A, AC81 G6) and depurination AP sites'], th: 'ซ่อม deamination (AC81 G6) และ depurination / AP site' },
       ner: { h: 'Nucleotide Excision Repair (NER)', b: ['Excises a short oligonucleotide containing UV-induced pyrimidine dimers', 'Defect causes Xeroderma pigmentosum (extreme UV skin cancer sensitivity)'], th: '\n- ซ่อม UV pyrimidine dimer\n- เสียแล้วเกิด Xeroderma pigmentosum' },
       mmr: { h: 'Mismatch Repair (MMR)', b: ['Fixes base mismatches and small loops missed by Pol 3\'→5\' proofreading', 'Defect causes Lynch syndrome (HNPCC)'], th: '\n- ซ่อมเบสผิดคู่หลัง replication\n- เสียแล้วเสี่ยงมะเร็งลำไส้ (Lynch)' },
       hr: { h: 'Homologous Recombination (HR)', b: ['Uses identical sister chromatid in S and G2 phases → error-free (AC82 G9)', 'Requires BRCA1/2; also drives crossing over in meiosis I (AC81 G8)'], th: '\n- ใช้ sister chromatid ใน S/G2 (ไม่พลาด)\n- ออกสอบ AC82 G9' },
@@ -217,19 +217,19 @@
         ['ssb', 'ber', 'Deamination turns cytosine into uracil (pairing with A next cycle → C:G becomes T:A / G→A).'],
         ['ber', '', '<b>Deamination</b> is excised by uracil-DNA glycosylase in <b>BER</b> (AC81 G6).']
       ] },
-      depur: { b: 'Base lost / AP site (AC82 G7)', src: 'AC82 draft Ch 9', dx: ['Missing base (AP site)', 'Depurination', 'Repaired by BER'], s: [
+      depur: { b: 'Base lost / AP site', src: 'GE II slides p.20–22', dx: ['Missing base (AP site)', 'Depurination', 'Repaired by BER'], s: [
         ['r0', 'ssb', 'A single nitrogenous base is hydrolyzed off the deoxyribose backbone.'],
         ['ssb', 'ber', 'This leaves an abasic (AP) site without distorting the helix like a bulky dimer.'],
-        ['ber', '', '<b>Depurination / depyrimidination</b> → AP endonuclease initiates <b>BER</b> (AC82 G7).']
+        ['ber', '', '<b>Depurination / depyrimidination</b> → AP endonuclease initiates <b>BER</b>.']
       ] },
       uv: { b: 'UV Thymine Dimer', src: 'GE II slides p.20, 23', dx: ['Bulky pyrimidine dimer', 'Helix distortion', 'NER (XP defect)'], s: [
         ['r0', 'ssb', 'UV light crosslinks adjacent pyrimidines on one strand.'],
         ['ssb', 'ner', 'The bulky dimer bends the DNA double helix, requiring multi-nucleotide excision.'],
         ['ner', '', '<b>Nucleotide Excision Repair (NER)</b> excises the damaged oligomer (defective in XP).']
       ] },
-      hr: { b: 'Ionizing Rad in S/G2 (AC82 G9)', src: 'AC82 draft Ch 9', dx: ['Ionizing radiation → DSB', 'S &amp; G2 phase', 'Homologous Recombination (HR)'], s: [
+      hr: { b: 'Ionizing Rad in G2 (AC82 G9)', src: 'AC82 Ch 9', dx: ['Ionizing radiation → DSB', 'G2 phase', 'Homologous Recombination (HR)'], s: [
         ['r0', 'dsb', 'Ionizing radiation snaps both strands of the DNA backbone (double-strand break).'],
-        ['dsb', 'hr', 'Repair occurs in S and G2 phases, when a replicated sister chromatid is present.'],
+        ['dsb', 'hr', 'In G2 (as in S phase) a replicated sister chromatid is present.'],
         ['hr', '', 'Error-free <b>Homologous Recombination (HR)</b> repairs the DSB using the sister chromatid (AC82 G9).']
       ] },
       nhej: { b: 'DSB in G1 (NHEJ)', src: 'GE II slides p.26–27', dx: ['DSB in G1 phase', 'No sister chromatid', 'NHEJ (error-prone)'], s: [
@@ -280,12 +280,12 @@
       cme: { h: 'Clathrin CME &amp; Retrograde', b: ['PCSK9 inhibitor spares LDLR → increases Clathrin-mediated endocytosis of LDL (AC81 P5)', 'PM → endosome → Golgi = Retrograde transport (AC81 P6)'], th: '\n- LDL/PCSK9 ใช้ Clathrin-mediated endocytosis\n- PM→Golgi คือ Retrograde' }
     },
     R: {
-      pex: { b: 'PEX / VLCFA (AC82 P1)', src: 'AC82 draft · Sorting slides p.21–22, 29', dx: ['Peroxisome PEX defect', 'Folded cargo pore', 'Gated transport'], s: [
+      pex: { b: 'PEX / VLCFA (AC82 P1)', src: 'AC82 Ch 13 · Sorting slides p.21–22, 29', dx: ['Peroxisome PEX defect', 'Folded cargo pore', 'Gated transport'], s: [
         ['cyt', 'gat', 'Peroxisomal matrix enzymes remain folded in the cytosol before import.'],
         ['gat', 'pex', 'Peroxisomal PEX13 forms a nuclear-pore-like YG phase classified under <b>Gated transport</b>.'],
         ['pex', '', 'PEX defect impairs <b>Gated transport</b> → VLCFA oxidation fails and VLCFAs accumulate (AC82 P1).']
       ] },
-      tom: { b: 'Mito Arg/Lys (AC82 P3)', src: 'AC82 draft · Sorting p.25', dx: ['Positively charged MTS', 'Transmembrane', 'TOM outer-membrane complex'], s: [
+      tom: { b: 'Mito Arg/Lys (AC82 P3)', src: 'AC82 Ch 13 · Sorting p.25', dx: ['Positively charged MTS', 'Transmembrane', 'TOM outer-membrane complex'], s: [
         ['cyt', 'tm', 'Mitochondrial precursors stay unfolded (chaperones) for post-translational transmembrane import.'],
         ['tm', 'mito', 'The Arg/Lys-rich N-terminal targeting sequence binds the outer-membrane translocon.'],
         ['mito', '', '<b>TOM complex</b> imports cargo across the outer mitochondrial membrane before TIM23 (AC82 P3).']
@@ -356,7 +356,7 @@
         ['rna', 'qpcr', 'Only 3 specific target genes — microarray is overkill; Western/ELISA measure protein.'],
         ['qpcr', '', 'Most efficient &amp; cost-effective choice = <b>Real-time RT-PCR (RT-qPCR)</b> (AC81 T1).']
       ] },
-      rflp: { b: 'Mutant Allele (AC81/82 T2)', src: 'AC81 Ch XVI Q3 · AC82 draft', dx: ['DNA allele check', 'Restriction cut change', 'PCR-RFLP'], s: [
+      rflp: { b: 'Mutant Allele (AC81/82 T2)', src: 'AC81 Ch XVI Q3 · AC82 Ch 15', dx: ['DNA allele check', 'Restriction cut change', 'PCR-RFLP'], s: [
         ['m0', 'dna', 'Need to distinguish a known mutant allele from normal allele in genomic DNA.'],
         ['dna', 'rflp', 'Amplify the locus by PCR and digest with a restriction enzyme sensitive to the point mutation.'],
         ['rflp', '', '<b>PCR-RFLP</b> separates normal vs mutant fragment sizes on a gel (AC81/82 T2).']
