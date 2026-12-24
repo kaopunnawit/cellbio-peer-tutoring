@@ -56,7 +56,7 @@ CVS.add({
       ex: "Apoenzyme (inactive protein alone) + cofactor/coenzyme → Holoenzyme (active). Proenzyme/zymogen is an inactive precursor requiring proteolytic cleavage; a prosthetic group is the tightly bound helper itself. AC77 and AC78 framed it as an enzyme that needs tightly bound biotin to carboxylate pyruvate to oxaloacetate (the recall names it “pyruvate dehydrogenase”; biotin → carboxylation, Enzyme slide p.11): without biotin it is the apoenzyme." },
     { t: "q", id: "E6", src: "AC77 · AC81", core: true, keep: true,
       q: "From the given reaction, what type of enzyme is arginase?",
-      fig: CVS.fig("e-ac81arg", "Arginase reaction from AC81 showing cleavage of arginine with H₂O into urea and ornithine", "ac81", 6),
+      fig: CVS.fig("e-ac81arg", "Reaction printed with the AC81 question", "ac81", 6),
       o: ["Lyase", "Hydrolase", "Transferase", "Oxidoreductase", "Synthase"],
       a: 1,
       ex: "Arginase uses H₂O to cleave a C–N bond in arginine to yield urea + ornithine — cleavage using water defines a Hydrolase (EC 3, Enzyme slide p.12). AC77 asked the class of Cas9, a bacterial RNA-guided enzyme that cleaves DNA strands: also a hydrolase." },

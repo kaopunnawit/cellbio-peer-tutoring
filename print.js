@@ -147,8 +147,7 @@ function qBlock(it, sid) {
   const A = it.t === 'q' ? [].concat(it.a) : [];
   let b = '<div class="pq' + (it.wide ? ' wide' : '') + '"><div class="pqh"><b>' + it.id + '</b>' + (it.src ? '<span class="src">' + it.src + '</span>' : '') + (it.core ? '<span class="chip core">core</span>' : '') + (it.t === 'tf' ? '<span class="src">True / False</span>' : '') + (it.group ? '<span class="src">' + it.group + '</span>' : '') + '</div>';
   b += '<div class="pstem">' + it.q + '</div>';
-  if (it.figRef) b += '<p class="pfigref">Same figure as ' + it.figRef + '</p>';
-  else if (it.fig) b += '<div class="pfig">' + eager(it.fig) + '</div>';
+  if (it.fig) b += '<div class="pfig">' + eager(it.fig) + '</div>';
   if (it.t === 'q') {
     b += '<ol class="popt">' + it.o.map((o, i) => '<li' + (TUTOR && A.indexOf(i) >= 0 ? ' class="isans"' : '') + '><span class="L">' + LET[i] + '</span><span>' + o + '</span></li>').join('') + '</ol>';
   } else if (it.t === 'tf') {

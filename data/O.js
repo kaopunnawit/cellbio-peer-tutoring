@@ -27,7 +27,7 @@ CVS.add({
 
     { t: "c", id: "O-C3", title: "Rough ER, Smooth ER (SR) & Golgi Apparatus", src: "Organelle slides p.21–27, 42",
       html: CVS.fig("o-er", "Continuous anastomosing cisternae with ribosome-studded and tubular domains", "org", 24) },
-    { t: "q", id: "O3", src: "AC81", core: true, keep: true, figRef: "O2",
+    { t: "q", id: "O3", src: "AC81", core: true, keep: true,
       fig: CVS.fig("o-ac81cell", "Labeled eukaryotic cell diagram from AC81 (A–E)", "ac81", 8),
       q: "What organelle in the figure stores calcium in muscle cells?",
       o: ["A", "B", "C", "D", "E"],
