@@ -20,7 +20,7 @@ CVS.add({
       ],
       a: 0,
       ex: "Pemphigus vulgaris is caused by autoantibodies against desmoglein 3 (and 1) — specialized cadherin-family adhesion proteins in epidermal desmosomes (Adhesion slide p.13)." },
-    { t: "q", id: "A2", src: "AC82 draft", core: true, keep: true,
+    { t: "q", id: "A2", src: "AC82", core: true, keep: true,
       q: "Which cell adhesion was disrupted in gastrocarcinoma cells?",
       o: [
         "Integrins to leukocytes",
@@ -47,17 +47,6 @@ CVS.add({
       a: 1,
       flag: "Recall note: Tight junctions form a cell–cell barrier that prevents paracellular leakage (gate) and maintains apical–basolateral polarity (fence; Adhesion slide p.14). PS82 official key chose B ('Cell-cell adhesion') because choice A ('Paracellular junction') is not a function name.",
       ex: "Tight junctions (claudins, occludin, ZO-1/2/3) seal adjacent epithelial cells (cell–cell junction) to block paracellular leakage and maintain polarity. Intercellular ion passage (D) belongs to gap junctions (connexins)." },
-    { t: "q", id: "A4", src: "AC82 draft", core: false, keep: true,
-      q: "claudin พัง <span class=\"muted\">(Loss of claudin in tight junctions impairs which barrier/transport pathway?)</span>",
-      o: [
-        "Paracellular leakage / permeability control (e.g., BBB or gut barrier breakdown)",
-        "Direct cytoplasmic ion coupling between adjacent cardiomyocytes",
-        "Hemidesmosome anchorage to the basal lamina",
-        "Transcellular GLUT2 glucose transport"
-      ],
-      a: 0,
-      flag: "AC82 draft recalled 'claudin พัง → paracellular'; distractors B–D were added from Adhesion slides p.14–16.",
-      ex: "Claudins and occludins form tight-junction strands that limit paracellular diffusion between epithelial/endothelial cells; claudin loss causes leaky gut (IBD) or blood–brain barrier breakdown (Adhesion p.15–16)." },
 
     { t: "c", id: "A-C3", title: "Leukocyte Extravasation (Selectins & Integrins)", src: "Adhesion slides p.18–21",
       html: CVS.fig("a-selectin", "Sequential endothelial rolling, activation, firm arrest, and transmigration", "adh", 18) },
@@ -72,12 +61,17 @@ CVS.add({
       ],
       a: 1,
       ex: "Endothelial selectins bind weakly to oligosaccharides on leukocytes, mediating loose attachment and rolling along the vessel wall before integrin (LFA-1)–ICAM-1 firm adhesion and diapedesis (Adhesion slide p.18)." },
-    { t: "q", id: "A6", src: "AC82 draft", core: true, keep: true,
-      q: "ติดเชื้อบ่อย ,พบ WBC มากในพลาสมา คาดว่าเกิดจาก leukocyte จับ epithelium cell ไม่ได้ (firm adhesion) defect ที่ไหน <span class=\"muted\">(Recurrent infections with high blood WBC due to failure of leukocyte FIRM adhesion to endothelium — which adhesion molecule is defective?)</span>",
-      o: ["Integrin", "Selectin", "Claudin", "Connexin"],
+    { t: "q", id: "A6", src: "AC82", core: true, keep: true,
+      q: "A patient presented with frequent infection. Laboratory findings show elevated plasma WBC, caused from leukocytes not having firm adhesion with the epithelial cells. What protein is defected?",
+      o: [
+        "Integrin",
+        "Selectin",
+        "Laminin",
+        "Collagen IV",
+        "Cadherin"
+      ],
       a: 0,
-      flag: "Recall note (DRAFT KEY CONFLICT): The raw AC82 draft table wrote 'selectin', which contradicts Adhesion slide p.18 ('selectin-mediated rolling → chemokine activation → integrin-mediated firm adhesion → diapedesis'). Failure of FIRM adhesion (leukocyte adhesion deficiency type 1) is an INTEGRIN (LFA-1 / β2-integrin) defect, whereas selectin mediates weak rolling.",
-      ex: "Leukocyte extravasation requires selectins for weak rolling, followed by chemokine-activated INTEGRINS (LFA-1 binding endothelial ICAM-1) for FIRM adhesion and diapedesis (Adhesion slide p.18)." },
+      ex: "Leukocyte extravasation requires selectins for weak rolling, followed by chemokine-activated INTEGRINS (LFA-1 binding endothelial ICAM-1) for FIRM adhesion and diapedesis (Adhesion slide p.18). An integrin defect keeps leukocytes in the blood (leukocyte adhesion deficiency type 1)." },
 
     { t: "c", id: "A-C4", title: "Extracellular Matrix: Basal Lamina, Collagen, Elastin & GAGs", src: "Adhesion slides p.22–38",
       html: CVS.fig("a-collagen", "Triple-helical fibrous protein architecture requiring vitamin C hydroxylation", "adh", 27) },

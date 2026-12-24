@@ -22,9 +22,9 @@ window.TUTOR_SCRIPT = {
       say: {
         "M-C1": "Start with the prokaryote-versus-eukaryote split: no nuclear wall means coupled transcription and translation, no histones—but watch out, polyribosomes exist in BOTH.",
         "M1": "Quick elimination: prokaryotes have circular DNA, polysomes, coupling, and polycistronic mRNA—only histones are missing.",
-        "M2": "Flip the question around: coupling transcription and translation is uniquely prokaryotic because there is no nuclear envelope.",
+        "M2": "Coupled transcription and translation needs a cell with no nuclear envelope; circular DNA and 70S ribosomes still exist in our mitochondria.",
         "M-C2": "Keep two bond levels straight: backbone hydrogen bonds build α-helices and β-sheets, while charged side chains like glutamate form ionic salt bridges.",
-        "M4": "Inside a β-pleated sheet itself, it is always backbone hydrogen bonding.",
+        "M4": "Alpha helix or beta sheet, the force is always backbone hydrogen bonding.",
         "M-C3": "Don't let clinical drug names fool you: heparin is a sulfated glycosaminoglycan—a carbohydrate polymer—so it carries glycosidic bonds.",
         "M6": "Spot the polysaccharide hiding in plain sight: heparin.",
         "M-C4": "Contrast protein jobs with lipid jobs: myelin electrical insulation and fat pads belong to lipids, whereas proteins still back up blood glucose during prolonged fasting.",
@@ -143,7 +143,7 @@ window.TUTOR_SCRIPT = {
         "S3": "Scan choice B immediately: calling a GPCR a GAP is flatly false—GPCR is a GEF.",
         "S4": "cAMP's direct downstream partner is Protein Kinase A (PKA).",
         "S-C3": "Contrast RTKs with steroid receptors in one breath: RTKs sit on the plasma membrane, dimerize, and autophosphorylate tyrosines.",
-        "S5": "Dimerization plus autophosphorylation cleanly separates RTKs from nuclear steroid receptors.",
+        "S5": "RTK means two steps in a row: the receptors dimerize, then autophosphorylate. Steroid receptors do neither.",
         "S-C4": "Close signaling with phosphatidylinositol—remember PIP₂ splits into IP₃ and DAG, making PI's main job cell signaling."
       }
     },
@@ -165,7 +165,7 @@ window.TUTOR_SCRIPT = {
         "A3": "Flag the PS82 key wording here: pick cell-cell adhesion over 'paracellular junction', and eliminate D because ion passage belongs to gap junctions.",
         "A-C3": "Draw the leukocyte cascade cleanly: selectin = loose rolling, integrin = firm arrest.",
         "A5": "Selectin's signature job is enabling loose leukocyte rolling on the endothelium.",
-        "A6": "Highlight the AC82 draft correction here: failure of FIRM adhesion with recurrent infections and high blood WBC is an INTEGRIN defect (LAD-1), not selectin.",
+        "A6": "Rolling is selectin, firm adhesion is integrin: recurrent infections with a high blood WBC point to an integrin defect (LAD-1).",
         "A-C4": "Hit the high-yield ECM list: Type IV + laminin in basal lamina, vitamin C for collagen hydroxylation, fibrillin-1 for Marfan, and GAGs for water cushioning.",
         "A-C5": "Walk through Case 2's dominant-negative homotrimer math—coin-flipping three identical α1(III) chains gives just 1/8 normal collagen!",
         "A8": "State both parts crisply: Ehlers-Danlos vascular/skin fragility from Type III collagen, and (1/2)³ = 1/8 normal versus 7/8 defective trimers."
@@ -194,7 +194,7 @@ window.TUTOR_SCRIPT = {
         "G6": "A G→A transition traces back to cytosine deamination (C→U pairing with A next round), repaired by BER.",
         "G-C5": "For double-strand breaks from ionizing radiation, check the cell-cycle clock: S and G2 have a sister chromatid for error-free HR.",
         "G8": "In meiosis, homologous recombination exchanges segments between homologs to increase genetic diversity.",
-        "G9": "Ionizing radiation plus repair during S and G2 phase points straight to Homologous Recombination (HR)."
+        "G9": "Double-strand break plus G2 phase means a sister chromatid is there to copy, so the answer is homologous recombination (HR)."
       }
     },
     R: {
@@ -212,7 +212,7 @@ window.TUTOR_SCRIPT = {
         "R1": "Eliminate the four prokaryotic hallmarks—only post-transcriptional mRNA processing belongs strictly to eukaryotes.",
         "R-C2": "Cover all three mRNA edits plus the HbE thalassemia diagram: a cryptic 5' donor inside Exon 1 chops the tail off Exon 1.",
         "R2": "Mutating AAUAAA wipes out the polyadenylation signal, blocking poly-A tail addition.",
-        "R4": "Show the HbE slide figure directly—cryptic 5' donor activation inside Exon 1 yields a SHORTER Exon 1 (and note the donor-vs-acceptor recall slip in the draft).",
+        "R4": "Draw intron 1 on the board: a new acceptor upstream cuts the intron short, so its tail stays attached and exon 2 gets longer. HbE is the mirror case, a new donor inside exon 1 makes exon 1 shorter.",
         "R-C3": "Separate 5' cap ribosome recruitment from Kozak start-codon recognition, and remind students that the ribosome trusts whatever amino acid synthetase attached.",
         "R5": "Defect in Kozak sequence means leaky scanning and incorrect recognition of the start codon.",
         "R-C4": "Follow one elongation cycle (peptidyl transferase P→A, translocation A→P) and finish with polyubiquitin tagging into the 26S proteasome.",
@@ -308,7 +308,7 @@ window.TUTOR_SCRIPT = {
       say: {
         "T-C1": "Match the PCR variant to the job: 3 genes of mRNA expression means RT-qPCR, while telling mutant and normal alleles apart means PCR-RFLP.",
         "T1": "For just 3 liver genes, Real-time RT-PCR beats microarrays on both efficiency and cost.",
-        "T2": "Gain or loss of a restriction site between normal and mutant alleles is textbook PCR-RFLP.",
+        "T2": "PCR first, then a restriction cut, then a gel: that sequence is textbook PCR-RFLP.",
         "T-C2": "Cover four rapid-fire facts: Northern for mRNA, red Cy5 for upregulated tumor genes, missing 3'-OH on Sanger ddNTPs, and PacBio for long plus accurate NGS.",
         "T3": "Cy5 red labels adenocarcinoma, so a bright red spot means higher expression in tumor than normal.",
         "T5": "Without a 3'-OH group on ddNTP, DNA polymerase cannot form the next phosphodiester bond—chain elongation halts.",
@@ -320,7 +320,7 @@ window.TUTOR_SCRIPT = {
         "T10": "Cloning a DNA gene into bacteria needs restriction cut, ligation, transformation, and selection—no reverse transcription.",
         "T-C5": "Nail CRISPR/Cas9's two parts—gRNA guides, Cas9 cuts DNA next to PAM—and clearly explain the AC81 key nuance on bacterial adaptive immunity.",
         "T11": "Cas9 is the endonuclease scissor that specifically cleaves the target DNA.",
-        "T12": "Flag the AC81 key conflict transparently: PS82 keyed A for bacterial adaptive immunity, while biologically Cas9 cuts viral DNA (Cas13 cuts RNA).",
+        "T12": "Say it plainly: Cas9 cuts viral DNA, so AC82 keys B. Mention that AC81's PS82 key picked A for the phrase adaptive immune system.",
         "T-C6": "Finish the entire Part I course on a clinical high note: Casgevy reactivating fetal hemoglobin by editing BCL11A ex vivo, plus Cas13 SHERLOCK diagnostics."
       }
     }

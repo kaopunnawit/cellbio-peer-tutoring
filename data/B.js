@@ -16,9 +16,15 @@ CVS.add({
       o: ["Cholesterol", "Sphingomyelin", "Phosphatidylcholine", "Phosphatidylinositol", "Phosphatidylserine"],
       a: 4,
       ex: "In healthy cells, phosphatidylserine (PS) is restricted to the inner (cytosolic) leaflet by flippase. During apoptosis (or platelet activation), scramblase flips PS to the outer leaflet as an 'Eat Me' signal detected by annexin V or macrophage Tim4 (Membrane Pt.1 p.8–10). AC76 asked which technique shows the distribution of phosphatidylserine in the membrane: fluorescent annexin V." },
-    { t: "q", id: "B2", src: "AC82 draft", core: true, keep: true,
-      q: "อะไร regulate ให้ PS อยู่ด้านใน <span class=\"muted\">(Which lipid transporter keeps phosphatidylserine confined to the inner cytosolic leaflet?)</span>",
-      o: ["Flippase", "Floppase", "Scramblase", "Ankyrin", "Phospholipase C"],
+    { t: "q", id: "B2", src: "AC82", core: true, keep: true,
+      q: "Which membrane transport protein is directly responsible for maintaining phosphatidylserine on the inner leaflet of the plasma membrane?",
+      o: [
+        "Flippase",
+        "Floppase",
+        "Scramblase",
+        "Ankyrin",
+        "Phospholipase C"
+      ],
       a: 0,
       ex: "Flippase moves phospholipids (PE, PS) INWARD (outer → inner leaflet, ATP-dependent). Floppase moves PC/SM OUTWARD (ATP-dependent). Scramblase mixes lipids bidirectionally (Ca²⁺-dependent, no ATP; defective in Scott syndrome)." },
 
@@ -44,14 +50,15 @@ CVS.add({
       o: ["SGLT1", "SGLT2", "GLUT2", "Na⁺/K⁺ ATPase", "H⁺/K⁺ ATPase"],
       a: 2,
       ex: "Glucose enters enterocytes across the apical brush border via SGLT1 (secondary active Na⁺-glucose symport) and exits across the basolateral membrane into the bloodstream via GLUT2 (facilitated uniport; Membrane Pt.2 p.13)." },
-    { t: "q", id: "B5", src: "AC78 · AC82 draft", core: false, keep: true,
-      q: "(อธิบายการขนส่งของ glucose ว่าเข้าพร้อมกับ sodium และเมื่อกลูโคสในเซลล์ลำไส้มากขึ้นเรื่อยๆ) Which process is used in the transportation of glucose through the basolateral membrane to the concentration gradient?",
+    { t: "q", id: "B5", src: "AC78 · AC82", core: false, keep: true,
+      q: "Which process is used in the transport of glucose through the basolateral membrane down the concentration gradient?",
+      fig: CVS.fig("b-ac78glut2", "Figure from the AC78 version, which asked what glucose transport across the boxed transporter is called", "ac7579", 56),
       o: [
         "Simple diffusion through cell membrane",
         "Primary active transport via GLUT-2",
         "Facilitated diffusion (uniport) via GLUT-2",
         "Primary active transport via SGLT-2",
-        "Receptor mediated"
+        "Receptor-mediated endocytosis"
       ],
       a: 2,
       ex: "Because apical SGLT1 concentrates glucose inside the enterocyte, basolateral exit down its concentration gradient requires no ATP — facilitated diffusion (uniport) via GLUT2. AC78 showed the intestinal glucose-absorption figure and asked what glucose transport across GLUT2 is called: passive, facilitated diffusion (Membrane Pt.2 p.13)." },
@@ -74,8 +81,8 @@ CVS.add({
 
     { t: "c", id: "B-C5", title: "Case 1: TTX, Cholera Toxin, ORS & Cystic Fibrosis", src: "Case 1 p.1 & Membrane Pt.2 p.29–33",
       html: "" },
-    { t: "q", id: "B7", src: "AC82 draft · Case 1", core: true, keep: true,
-      q: "cholera toxin แล้วถาม CFTR ทำอะไร <span class=\"muted\">(In cholera toxin poisoning, what type of membrane transport does the activated CFTR channel perform?)</span>",
+    { t: "q", id: "B7", src: "Case 1", core: true, keep: true,
+      q: "In cholera toxin poisoning, what type of membrane transport does the activated CFTR channel perform?",
       o: [
         "Cl⁻ uniport",
         "Cl⁻ symport",
@@ -84,17 +91,17 @@ CVS.add({
       ],
       a: 0,
       ex: "Cholera toxin constitutively activates Gsα → adenylyl cyclase → ↑ cAMP → PKA phosphorylates and opens CFTR, an apical Cl⁻ channel mediating passive Cl⁻ efflux (uniport) into the gut lumen, pulling Na⁺ and H₂O osmotically to cause rice-water diarrhea." },
-    { t: "q", id: "B8", src: "AC77 · AC78 · AC82 draft · Case 1", core: false, keep: true,
-      q: "tetrodotoxin <span class=\"muted\">(How does tetrodotoxin cause perioral tingling, numbness, and paralysis?)</span>",
+    { t: "q", id: "B8", src: "AC77 · AC78 · Case 1", core: false, keep: true,
+      q: "Tetrodotoxin (TTX) is a potent neurotoxin found in pufferfish. Tetrodotoxin interferes with the transmission of signals from nerves to muscles and causes an increasing paralysis of the muscles of the body. Tetrodotoxin poisoning can result in increased extracellular sodium matrix and can be fatal. What is its possible effect?",
       o: [
-        "Blocks voltage-gated Na⁺ channels → inhibits depolarization & action potential",
-        "Blocks Na⁺/K⁺-ATPase directly → stops resting membrane potential",
-        "Constitutively opens CFTR Cl⁻ channels → secretory diarrhea",
-        "Blocks aquaporin-2 channels in collecting ducts"
+        "binding to the voltage-gated sodium channels and inhibiting the firing of action potentials",
+        "binding to the voltage-gated sodium channels and increasing frequency of action potentials",
+        "binding to the voltage-gated potassium channels and inhibiting the firing of action potentials",
+        "binding to the voltage-gated potassium channels and decreasing amplitude of action potentials",
+        "binding to the non-gated potassium channels and prolonging the refractory period"
       ],
       a: 0,
-      flag: "AC82 draft recalled the topic ('tetrodotoxin' → 'ปิด depolarization / Action potential'); full choices were written from Case 1 & Membrane Pt.2 p.30.",
-      ex: "TTX plugs the outer pore of voltage-gated Na⁺ channels, preventing Na⁺ influx needed for membrane depolarization and action potential propagation. AC77 and AC78 asked the same in MCQ form: TTX binds voltage-gated Na⁺ channels and stops the firing of action potentials (distractors swapped in more frequent firing or K⁺ channels)." },
+      ex: "TTX plugs the outer pore of voltage-gated Na⁺ channels, preventing the Na⁺ influx needed for membrane depolarization and action potential propagation (Membrane Pt.2 p.30)." },
     { t: "open", id: "B9", src: "Case 1 Q3–Q7", core: true,
       q: "(Case 1) Explain (1) why ORS uses equimolar NaCl + glucose (and why 50 g glucose, sports drinks, or pure water fail), and (2) why the Irish tourist with cystic fibrosis (CFTR mutation) did NOT develop cholera diarrhea.",
       ans: "(1) Cholera leaves apical SGLT1 intact: equimolar Na⁺ + glucose drives Na⁺/glucose cotransport into enterocytes, pulling water osmotically back into blood. Pure water lacks Na⁺/glucose so absorption is poor; excessive glucose (50 g) or sugary sports drinks make the gut lumen hyperosmotic, pulling MORE water out (osmotic diarrhea). (2) Cholera causes secretory diarrhea by locking CFTR Cl⁻ channels open via ↑ cAMP; a patient with mutated/absent CFTR (CF) cannot secrete Cl⁻ into the gut lumen, protecting against cholera-induced fluid loss (heterozygote advantage)." }

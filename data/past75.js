@@ -106,7 +106,8 @@ CVS.after("E-C2", [
       ex: "Ligases (synthetases) form a bond between two molecules using energy from ATP, e.g. DNA ligase and DNA polymerase (Enzyme slide p.12). Synthases also join molecules but without ATP, and are grouped as transferases or lyases." },
     { id: "E17", src: "AC78", core: false,
       q: "The breakdown of fructose-1,6-bisphosphate into DHAP and PGAL requires the use of an enzyme. Which type of enzyme is used in this reaction?",
-      o: ["Oxidoreductase", "Hydrolase", "Lyase", "Ligase", "Synthase"],
+      fig: CVS.fig("e-ac78aldolase", "Reaction printed with the AC78 question", "ac7579", 52),
+    o: ["Oxidoreductase", "Hydrolase", "Lyase", "Ligase", "Synthase"],
       a: 2,
       ex: "Splitting fructose-1,6-bisphosphate into DHAP and glyceraldehyde-3-phosphate (PGAL) breaks a C–C bond without water and without oxidation, which defines a lyase (Enzyme slide p.12)." }
 ]);
@@ -246,7 +247,8 @@ CVS.after("B-C3", [
       ex: "Intestinal amino acid absorption works like glucose absorption: Na⁺-coupled secondary active transport across the apical membrane, then facilitated diffusion (uniport) out across the basolateral membrane into the blood (Membrane Pt.2 p.13, \"same as amino acid absorption\")." },
     { id: "B21", src: "AC78", core: false,
       q: "The figure demonstrates a mechanism for glucose absorption in small intestine. What is the transport of Na⁺ and glucose across SGLT2 called?",
-      o: ["Passive, simple diffusion", "Passive, facilitated diffusion", "Active, primary active transport", "Active, secondary active transport", "Active, facilitated diffusion"],
+      fig: CVS.fig("b-ac78sglt2", "Figure printed with the AC78 question", "ac7579", 56),
+    o: ["Passive, simple diffusion", "Passive, facilitated diffusion", "Active, primary active transport", "Active, secondary active transport", "Active, facilitated diffusion"],
       a: 3,
       ex: "The Na⁺–glucose symporter (SGLT) uses the Na⁺ gradient made by the Na⁺/K⁺ pump to move glucose against its gradient without using ATP directly, i.e. secondary active transport (Membrane Pt.2 p.12–13). Glucose then leaves through GLUT2 by facilitated diffusion.",
       flag: "Recalled stem says SGLT2; the intestinal apical transporter on Membrane Pt.2 slide p.13 is SGLT-1. The answer is the same, since both SGLTs are Na⁺–glucose symporters (p.12)." }
@@ -713,8 +715,9 @@ CVS.after("T-C3", [
       a: 0,
       ex: "Differential centrifugation spins the homogenate repeatedly at stepwise higher speeds, pelleting large, heavy components (nuclei) first and smaller organelles later (MT I slides p.3–4). Chromatography and electrophoresis separate molecules, not organelles." },
     { id: "T19", src: "AC75 · AC76 · AC78 · AC79", core: false,
-      q: "A partially purified cell extract consists of mitochondria (1.19 g/cm³), lysosome (1.12 g/cm³), and peroxisome (1.23 g/cm³). If a researcher wants to purify lysosome by using density gradient centrifugation, which of the following fractions should be collected? <span class=\"muted\">(Tube in the exam picture: fraction A at the top, B in the middle, C at the bottom.)</span>",
-      o: ["Fraction A", "Fraction B", "Fraction C", "Between fraction A and B", "Between fraction B and C"],
+      q: "A partially purified cell extract consists of mitochondria (1.19 g/cm³), lysosome (1.12 g/cm³), and peroxisome (1.23 g/cm³). If a researcher wants to purify lysosome by using density gradient centrifugation, which of the following fractions should be collected?",
+      fig: CVS.fig("t-ac79tube", "Centrifuge tube printed with the question (fractions A–C)", "ac7579", 7, "tall"),
+    o: ["Fraction A", "Fraction B", "Fraction C", "Between fraction A and B", "Between fraction B and C"],
       a: 0,
       ex: "In density gradient centrifugation each component moves until it reaches medium of its own density and stops as a band (MT I slides p.5). Lysosomes are the least dense (1.12), so they band highest (fraction A), then mitochondria (1.19, B) and peroxisomes (1.23, C) at the bottom." },
     { id: "T20", src: "AC75 · AC76 · AC77", core: false,

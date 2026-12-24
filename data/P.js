@@ -9,30 +9,42 @@ CVS.add({
     { t: "c", id: "P-C1", title: "Sorting Pathways, Apicoplast & Gated Transport (Nucleus & Peroxisome)", src: "Protein Sorting slides p.1–22, 29",
       html: CVS.fig("p-overview", "Three major intracellular trafficking routes: gated, transmembrane, and vesicular", "sort", 9) +
             CVS.fig("p-nls", "Importin-mediated cargo passage through the nuclear pore complex driven by Ran-GTP", "sort", 15) },
-    { t: "q", id: "P1", src: "AC78 · AC82 draft", core: true, keep: true,
-      q: "VLCFA คั่ง เกิดความผิดปกติของ PEX เป็นความผิดปกติของ transport แบบไหน <span class=\"muted\">(Very-long-chain fatty acids accumulate due to a peroxisomal PEX defect — which of the 3 protein-sorting mechanisms is impaired?)</span>",
+    { t: "q", id: "P1", src: "AC78 · AC82", core: true, keep: true,
+      q: "A PEX abnormality causes accumulation of VLCFA. What type of transport is affected?",
       o: [
         "Gated transport",
         "Transmembrane transport",
-        "Vesicular transport",
-        "Co-translational translocation"
+        "Anterograde transport",
+        "Retrograde transport",
+        "Vesicular transport"
       ],
       a: 0,
       ex: "This course's Protein Sorting slides (p.12, 21–22, 29) explicitly classify BOTH nuclear AND peroxisomal import under Gated transport, because peroxisomal PEX13 forms a nuclear-pore-like YG-repeat phase that imports folded cargo proteins. AC78 gave a similar case (very high VLCFA, low plasmalogens, white-matter changes) and asked for the defect: mutation of Pex-encoding genes (Protein Sorting slide p.22)." },
-    { t: "q", id: "P2", src: "AC82 draft", core: true, keep: true,
-      q: "Fosmidomycin is an antimalarial drug against Plasmodium falciparum that does not harm human RBCs or hepatocytes. Which organelle is targeted?",
-      o: ["Apicoplast", "Mitochondria", "Peroxisome", "Lysosome", "Golgi apparatus"],
-      a: 0,
+    { t: "q", id: "P2", src: "AC82", core: true, keep: true,
+      q: "Fosmidomycin is a malaria medication that targets <i>Plasmodium falciparum</i> but does not harm RBCs and hepatocytes. What organelle is targeted by this drug?",
+      o: [
+        "Lysosome",
+        "Peroxisome",
+        "Mitochondria",
+        "Apicoplast",
+        "Endoplasmic reticulum"
+      ],
+      a: 3,
       ex: "Plasmodium falciparum possesses an apicoplast (a plastid-derived organelle acquired by secondary endosymbiosis that is absent in humans), making its isoprenoid pathway a selective target for fosmidomycin (Protein Sorting slide p.8)." },
 
     { t: "c", id: "P-C2", title: "Transmembrane Transport: Mitochondria (TOM/TIM) & ER (SRP)", src: "Protein Sorting slides p.23–30",
       html: CVS.fig("p-mito", "Post-translational import of unfolded precursor proteins across double mitochondrial membranes", "sort", 25) +
             CVS.fig("p-srp", "Co-translational docking of ribosome-nascent chain complex onto the Sec61 translocon", "sort", 26) },
-    { t: "q", id: "P3", src: "AC82 draft", core: true, keep: true,
-      q: "Translocon ที่จับ Arg, Lys บน outer membrane ของ mitochondria คืออะไร <span class=\"muted\">(Which mitochondrial outer-membrane translocon recognizes the positively charged Arg/Lys-rich targeting sequence?)</span>",
-      o: ["TOM complex", "TIM23 complex", "Sec61 complex", "Importin-β", "PEX5/PEX13"],
-      a: 0,
-      flag: "AC82 draft recalled 'Translocon… Arg, Lys, outer membrane mitochondria → TOM'; distractors B–E added from Protein Sorting slides p.15–29.",
+    { t: "q", id: "P3", src: "AC82", core: true, keep: true,
+      q: "A protein complex located in the outer mitochondrial membrane carries out translocation of polypeptides with multiple Arg and Lys residues near its N-terminus. What is the name of this complex?",
+      o: [
+        "SRP",
+        "TIM23",
+        "TOM",
+        "PEX",
+        "Translocon"
+      ],
+      a: 2,
       ex: "The TOM (Translocase of the Outer Membrane) complex recognizes the N-terminal amphipathic α-helix enriched in positively charged Arg and Lys residues on mitochondrial precursor proteins, before handing them to TIM23/TIM22 at the inner membrane (Protein Sorting slides p.25, 29)." },
 
     { t: "c", id: "P-C3", title: "Vesicular Transport: COPII, COPI, Clathrin & I-Cell Disease", src: "Protein Sorting slides p.31–39",

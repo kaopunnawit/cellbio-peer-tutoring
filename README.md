@@ -17,7 +17,7 @@ Open the student and tutor decks in the same browser and tick *Follow student* i
 
 **QR codes** for a shared screen or a printed page: the start card of the student deck shows QR codes that open the deck and download the AC-based learning PDF; the cover of each PDF carries the same pair (the Tutor PDF: tutor deck + Tutor PDF). Every code was decoded back to its URL (`tools/qr.py`).
 
-## Sections (62 concepts · 229 questions · 84 core · 340 cloze blanks · 87 figures)
+## Sections (62 concepts · 231 questions · 84 core · 340 cloze blanks · 97 figures)
 
 | ID | Section | Source handout |
 |---|---|---|
@@ -37,13 +37,13 @@ Open the student and tutor decks in the same browser and tick *Follow student* i
 
 ## Where the questions come from
 
-The problems come from the **past papers**, treated as one exam pool: **AC75–79** (MDCU 75–79 recall, Fundamental Cell Biology, with its answer key), **AC81 / ACetaldehyde81 Part I** with the Peer Support 82 answer key, and the Part I items from **AC82 draft / ACetoacetate 82**, plus the official **Case 1** (TTX, Cholera, ORS, CFTR), **Case 2** (Ehlers-Danlos Type III collagen), and **Case 3.2** (α-Thalassemia multiplex gap-PCR) discussion problems. Only AC75–79 items whose topic the current Part I lectures teach are included.
+The problems come from the **past papers**, treated as one exam pool: **AC75–79** (MDCU 75–79 recall, Fundamental Cell Biology, with its answer key), **AC81 / ACetaldehyde81 Part I** with the Peer Support 82 answer key, and **AC82 / ACetoacetate 82 Part I** with its short key (50 of 54 questions recalled), plus the official **Case 1** (TTX, Cholera, ORS, CFTR), **Case 2** (Ehlers-Danlos Type III collagen), and **Case 3.2** (α-Thalassemia multiplex gap-PCR) discussion problems. Only AC75–79 items whose topic the current Part I lectures teach are included.
 
-- **Grouped across years**: a question that came up in several years is one item tagged with every year, e.g. `AC76 · AC77 · AC81` or `AC78 · AC82 draft`; variant wording or rotating distractors are noted in its explanation. Each question sits right after the concept card it tests.
+- **Grouped across years**: a question that came up in several years is one item tagged with every year, e.g. `AC76 · AC77 · AC81` or `AC78 · AC82`; variant wording or rotating distractors are noted in its explanation. Each question sits right after the concept card it tests.
 - **Interactive flowcharts (5)**: clickable SVG solvers and decision maps on **E-C3** (Michaelis–Menten $k_{\text{cat}}$ & $K_m$ calculator), **B-C2** (Membrane transport & clinical toxins classifier), **G-C4** (DNA damage → BER/NER/MMR/HR/NHEJ selector), **P-C2** (Protein sorting & vesicular trafficking router), and **T-C3** (Molecular technology method selector). Click any box to read why that step matters, load a past-paper preset, or enter your own numbers and press *Next step*. The PDF prints static copies without the interactive controls.
-- **Recall notes**: where a recalled answer key disagrees with the lecture slides (e.g., AC75–79 E14 Gibbs free energy, Y13 p16 vs p53, AC82 leukocyte firm adhesion integrin vs selectin, HbE cryptic 5' donor vs acceptor), the item keeps the recalled wording and adds a *Recall note* with the slide evidence.
+- **Recall notes**: where a recalled answer key disagrees with the lecture slides (e.g., AC75–79 E14 Gibbs free energy, Y13 p16 vs p53, AC82 A12 collagen probability) or two years key the same question differently (T12 CRISPR/Cas9), the item keeps the recalled wording and adds a *Recall note* with the slide evidence.
 - **Thai layers**: every concept card has Thai key points (`THAI_CONCEPT`), a Thai explanation (`THAI_EXPLAIN`, press `L` in the student deck), and Thai tutor notes (`TUTOR_NOTES`); every question has 1–3 Thai explanation bullets (`THAI_Q`).
-- **Figures**: every course figure is one whole handout slide (never a crop), rendered from the handout at 2× so the smallest label stays sharp when you zoom in (GoodNotes or click-to-zoom). The three AC81 exam figures and the Case 3.2 gel are the exam's or case's own pictures.
+- **Figures**: every course figure is one whole handout slide (never a crop), rendered from the handout at 2× so the smallest label stays sharp when you zoom in (GoodNotes or click-to-zoom). **Exam pictures**: a question that came with a picture or a data table (AC77–79, AC81, AC82) shows the paper's own picture under its stem in both decks and both PDFs; `node check.js` fails when a stem names a picture and none is shown. The Case 3.2 gel is the case's own picture.
 
 ## Pages
 

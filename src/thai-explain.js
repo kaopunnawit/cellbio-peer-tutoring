@@ -223,7 +223,7 @@ window.THAI_EXPLAIN = {
     "<b>BER (Base Excision Repair)</b>: ซ่อมเบสเดี่ยวที่ไม่บิดเกลียว เช่น <b>Deamination</b> (C→U → G→A) และ <b>Depurination</b> (เบสหลุดเกิด AP site) ด้วย glycosylase",
     "<b>NER (Nucleotide Excision Repair)</b>: ตัดแถบโอลิโกนิวคลีโอไทด์ที่มีรอยพังขนาดใหญ่ เช่น <b>UV pyrimidine dimer</b> (เสีย = Xeroderma pigmentosum)",
     "<b>MMR (Mismatch Repair)</b>: เก็บกวาดเบสผิดคู่หลัง replication (เสีย = Lynch syndrome / HNPCC)",
-    "<b>จำเร็ว AC81/AC82</b>:\n- G→A = Deamination\n- เบสหาย = Depurination\n- ทั้งคู่ซ่อมด้วย BER"
+    "<b>จำเร็ว</b>:\n- G→A = Deamination\n- เบสหาย = Depurination\n- ทั้งคู่ซ่อมด้วย BER"
   ],
   "G-C5": [
     "<b>Double-strand break (DSB)</b>: เกิดจาก<b>รังสีไอออไนซ์</b> (X-ray, γ-ray) ตัดแกน DNA ขาดพร้อมกันทั้ง 2 สาย",

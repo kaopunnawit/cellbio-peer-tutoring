@@ -78,7 +78,7 @@ window.TUTOR_NOTES = {
     "ย้ำจุดตาย AC81/82: เส้นใย Microtubule ใช้ GTP ในการต่อสาย แต่ <b>Motor proteins</b> (kinesin, dynein, myosin) ใช้ <b>ATP เสมอ</b>!"
   ] },
   "K-C2": { b: [
-    "ชี้ให้น้องจำ 9+2 (motile cilia/flagella) กับ 9+0 (basal body/centriole) และโปรตีน Tau ที่เชื่อมโยงกับ Alzheimer's ใน AC82 K3"
+    "ชี้ให้น้องจำ 9+2 (motile cilia/flagella) กับ 9+0 (basal body/centriole) และโปรตีน Tau ที่เชื่อมโยงกับ Alzheimer's"
   ] },
   "K-C3": { b: [
     "AC81 K4 (Laminopathy) ตัดช้อยส์ง่ายมาก: อะไรที่อยู่ในนิวเคลียส (envelope, chromatin, nuclear strength) โดนหมด เหลือ intracellular transport ในไซโทพลาซึมที่ไม่เกี่ยว"
@@ -99,7 +99,7 @@ window.TUTOR_NOTES = {
     "ท่องสเต็ป RTK สั้น ๆ 4 คำ: <b>Ligand → Dimer → Auto-P → Grb2–Sos–Ras</b>"
   ] },
   "S-C4": { b: [
-    "AC82 S6 ถามตรง ๆ ว่า Phosphatidylinositol ทำหน้าที่อะไร → Cell signaling (เพราะเป็นแม่ของ PIP₂ → IP₃/DAG และ PIP₃)"
+    "AC82 S6 ถามตรง ๆ ว่า Phosphatidylinositol สำคัญกับกระบวนการไหน → Signal induction (เพราะเป็นแม่ของ PIP₂ → IP₃/DAG และ PIP₃)"
   ] },
 
   "A-C1": { b: [
@@ -109,7 +109,7 @@ window.TUTOR_NOTES = {
     "เล่าจุดระวังของ AC81 A3: หลายคนเห็นคำว่า 'Paracellular junction' ในช้อยส์ A แล้วรีบกา แต่เฉลย PS82 ตอบ B (Cell-cell adhesion) เพราะ Tight junction คุม paracellular permeability ไม่ได้เรียกว่า 'paracellular junction'"
   ] },
   "A-C3": { b: [
-    "เตือนเสียงดังสำหรับ AC82 A6: ร่างบันทึกของรุ่น 82 จดเฉลยไว้ว่า selectin แต่สไลด์หน้า 18 เขียนชัดว่า <b>Selectin = rolling</b> และ <b>Integrin = firm adhesion</b>! ให้ยึดตามสไลด์อาจารย์"
+    "AC82 A6 ให้คีย์เวิร์ด <b>firm adhesion</b> มาตรง ๆ แล้ววาง selectin ไว้เป็นตัวหลอก: สไลด์หน้า 18 เขียนชัดว่า <b>Selectin = rolling</b> และ <b>Integrin = firm adhesion</b>"
   ], d: [
     "Selectin (weak rolling) --> Chemokine --> Integrin LFA-1 + ICAM-1 (FIRM adhesion) --> Diapedesis"
   ] },
@@ -131,17 +131,17 @@ window.TUTOR_NOTES = {
     "เชื่อมโยง Telomerase กับ 2 ฝั่ง:\n- ปิดในเซลล์ปกติ (fibroblast แก่และหยุดแบ่งตัว)\n- เปิดใหม่ในเซลล์มะเร็ง (แบ่งตัวเป็นอมตะ)"
   ] },
   "G-C4": { b: [
-    "เปิด Flowchart <b>repair</b> ไล่เคส AC81 G6 (G→A deamination → BER), AC82 G7 (เบสหาย depurination → BER), UV dimer (NER) และ AC82 G9 (รังสีไอออไนซ์ใน S/G2 → HR)"
+    "เปิด Flowchart <b>repair</b> ไล่เคส AC81 G6 (G→A deamination → BER), เบสหาย (depurination → BER), UV dimer (NER) และ AC82 G9 (รังสีไอออไนซ์ใน G2 → HR)"
   ] },
   "G-C5": { b: [
-    "AC82 G9 ใจดีให้คีย์เวิร์ด <b>S phase and G2 phase</b> มาชัดมาก → เพราะมี sister chromatid แล้วจึงใช้ <b>HR</b> เสมอ (ถ้า G1 จึงเป็น NHEJ)"
+    "AC82 G9 ให้คีย์เวิร์ด <b>G2 phase</b> มาชัดมาก → เพราะมี sister chromatid แล้วจึงใช้ <b>HR</b> เสมอ (ถ้า G1 จึงเป็น NHEJ)"
   ] },
 
   "R-C1": { b: [
     "เน้นบทบาทหาง CTD ของ RNA Pol II ในยูคาริโอตที่เป็นตัวควบคุม 5' cap, splicing และ poly-A ทันทีขณะถอดรหัส"
   ] },
   "R-C2": { b: [
-    "ชี้รูปสไลด์ HbE (r-thal) ให้ชัดสำหรับ AC82 R4: กลายพันธุ์ที่ codon 26 ใน Exon 1 เปิด <b>cryptic 5' donor</b> ทำให้ตัดปลาย Exon 1 ทิ้ง → <b>Exon 1 สั้นลง</b> (ย้ำว่าในร่าง AC82 นิสิตจำคำว่า donor สลับเป็น acceptor)"
+    "วาด exon 1, intron 1 และ exon 2 บนกระดานแล้วเทียบสองกรณี:\n- AC82 R4: เกิด <b>acceptor</b> ใหม่ก่อนตำแหน่งเดิมใน intron 1 → <b>Exon 2 ยาวขึ้น</b>\n- สไลด์ HbE (r-thal): codon 26 เปิด <b>cryptic 5' donor</b> ใน exon 1 → <b>Exon 1 สั้นลง</b>"
   ] },
   "R-C3": { b: [
     "ย้ำความต่าง 5' cap (เรียก 40S มาจับ) vs <b>Kozak sequence</b> (หาตำแหน่ง start AUG ให้ตรง) และเน้นว่าไรโบโซมไม่ตรวจกรดอะมิโนบน tRNA ที่ชาร์จผิด"
@@ -220,7 +220,7 @@ window.TUTOR_NOTES = {
     "อธิบาย nuance ของ AC81/82 T10: โจทย์ตั้งต้นจากยีน DNA จึงไม่ต้องทำ Reverse transcription (C) แต่ถ้าเป็น RNA virus หรือยีนยูคาริโอตที่มี intron จะต้องใช้ RT สร้าง cDNA ก่อน"
   ] },
   "T-C5": { b: [
-    "อธิบายความขัดแย้งใน AC81 T12 อย่างตรงไปตรงมา: เฉลย PS82 เลือก A เพราะมีคำว่า <b>adaptive immune system in bacteria</b> (ซึ่ง AC82 ก็ออกแยกคำนี้ออกมาตรง ๆ) แต่ทางชีววิทยา <b>Cas9 ตัด DNA</b> ไม่ใช่ mRNA (Cas13 ต่างหากที่ตัด RNA)"
+    "T12 เฉลยไม่ตรงกันสองปี:\n- AC81 (เฉลย PS82) เลือก A เพราะมีคำว่า <b>adaptive immune system in bacteria</b>\n- AC82 เลือก B เพราะ <b>Cas9 ตัด DNA</b> ไม่ใช่ mRNA (Cas13 ต่างหากที่ตัด RNA)"
   ] },
   "T-C6": { b: [
     "ปิดท้ายด้วย Casgevy ที่กำลังฮิตในวงการแพทย์: แทนที่จะไปซ่อมยีน β-globin โดยตรง เขาใช้วิธีตัด 'ตัวเบรก' (BCL11A) เพื่อปลุก HbF กลับมาแทน!"

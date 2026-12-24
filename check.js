@@ -7,6 +7,8 @@ const S=ctx.CVS.sections,ids=new Set(),errs=[],warn=[];const tot={c:0,q:0,tf:0,o
 const say=(sid,id)=>{const sc=(ctx.TUTOR_SCRIPT.sec||{})[sid];return !!(sc&&sc.say&&sc.say[id]);};
 const plain=h=>String(h).replace(/<[^>]+>/g,' ').replace(/&[a-z#0-9]+;/gi,' ').replace(/\s+/g,' ').trim();
 const imgs=new Set();
+/* a question whose stem points at a picture must show it: the paper's own picture, not a description */
+const PIC=/\b(in|to|from) the (figure|picture|photo|image|diagram|graph|illustration|(following |below )?table)\b|\b(shown|appearance|following|picture|figure) below\b|\bthe (given reaction|following table)\b|\bunder a microscope\b|\[(photo|figure|picture)|ในรูป|ตามรูป|จากรูป/i;
 console.log('sec short                  c   q  tf open core blanks figs');
 S.forEach(s=>{let n={c:0,q:0,tf:0,open:0,core:0,blanks:0,figs:0},seenC=false;
  ['id','short','title','kind','blurb'].forEach(k=>{if(!s[k])errs.push('section '+s.id+' missing '+k)});
@@ -28,6 +30,7 @@ S.forEach(s=>{let n={c:0,q:0,tf:0,open:0,core:0,blanks:0,figs:0},seenC=false;
    if(!seenC)errs.push('question before any concept '+it.id);
    if(!it.q)errs.push('no stem '+it.id);
    if(!it.src)errs.push('no src '+it.id);
+   if(PIC.test(it.q)&&!it.fig&&!it.noFig)errs.push('stem names a picture but shows none (add fig, or noFig if the paper has none) '+it.id);
    if(it.t==='q'){if(!Array.isArray(it.o)||it.o.length<2)errs.push('options '+it.id);const A=Array.isArray(it.a)?it.a:[it.a];A.forEach(a=>{if(!(Number.isInteger(a)&&a>=0&&a<it.o.length))errs.push('bad ans '+it.id)});}
    if(it.t==='tf'&&typeof it.a!=='boolean')errs.push('tf ans '+it.id);
    if(it.t==='open'&&!it.ans)errs.push('open without ans '+it.id);
