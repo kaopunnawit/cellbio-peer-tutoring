@@ -52,7 +52,7 @@ CVS.add({
       ex: "Glucose enters enterocytes across the apical brush border via SGLT1 (secondary active Na⁺-glucose symport) and exits across the basolateral membrane into the bloodstream via GLUT2 (facilitated uniport; Membrane Pt.2 p.13)." },
     { t: "q", id: "B5", src: "AC78 · AC82", core: false, keep: true,
       q: "Which process is used in the transport of glucose through the basolateral membrane down the concentration gradient?",
-      fig: CVS.fig("b-ac78glut2", "Figure from the AC78 version, which asked what glucose transport across the boxed transporter is called", "ac7579", 56),
+      fig: CVS.fig("b-ac78glut2", "Figure from the AC78 version, which asked what glucose transport across the boxed transporter is called", "ac7579", 56, "cap"),
       o: [
         "Simple diffusion through cell membrane",
         "Primary active transport via GLUT-2",

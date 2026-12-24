@@ -39,7 +39,7 @@ CVS.add({
             CVS.fig("t-ngs", "Comparison of short-read and long-read next-generation platforms by length and accuracy", "mt1", 28) },
     { t: "q", id: "T3", src: "AC77 · AC78 · AC82", core: true, keep: true,
       q: "Two cDNA samples are prepared. Sample 1 was extracted from an adenocarcinoma cell and labeled with red fluorescent dye. Sample 2 was extracted from a normal cell and labeled with green fluorescent dye. They were compared using DNA microarrays. In the combined image, the spot corresponding to the gene HER2 appears red. Which of the following can be concluded?",
-      fig: CVS.fig("t-ac78array", "Array image from the AC77 and AC78 version of this question (tumour cDNA red, normal cDNA green)", "ac7579", 88),
+      fig: CVS.fig("t-ac78array", "Array image from the AC77 and AC78 version of this question (tumour cDNA red, normal cDNA green)", "ac7579", 88, "cap"),
       o: [
         "There is complete deletion of HER2 in the normal cell.",
         "There is a point mutation in HER2.",
@@ -62,7 +62,7 @@ CVS.add({
       ex: "SNoW DRoP mnemonic: Southern = DNA, Northern = RNA (mRNA), Western = Protein (MT I slides p.21, 39)." },
     { t: "q", id: "T5", src: "AC76 · AC78 · AC79 · AC82", core: true, keep: true,
       q: "What causes early termination of DNA synthesis in Sanger sequencing?",
-      fig: CVS.fig("t-ac78ddntp", "Molecule shown in the AC78 and AC79 versions, which asked which method uses it", "ac7579", 22),
+      fig: CVS.fig("t-ac78ddntp", "Molecule shown in the AC78 and AC79 versions, which asked which method uses it", "ac7579", 22, "cap"),
       o: [
         "Presence of a 2' OH group",
         "Absence of a 3' OH group",

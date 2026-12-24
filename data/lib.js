@@ -29,7 +29,7 @@ window.CVS = {
     case3: 'Case Discussion 3 (Thalassemia)',
     ac81: 'ACetaldehyde81 Part I (AC81)',
     ac82: 'ACetoacetate 82 Part I (AC82)',
-    ac7579: 'AC75–79 Cell Biology recall (MDCU 75–79)'
+    ac7579: 'AC75–79 Cell Biology recall'
   },
   /* One fact per line: a text line may carry sub-points written 'Head:\n- point\n- point'.
      It renders as the head followed by a nested list. Never join separate facts with ' · ' (node check.js rejects it). */

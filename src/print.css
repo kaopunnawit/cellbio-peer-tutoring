@@ -57,6 +57,8 @@ table.toc td:first-child { white-space: normal; }
 .pfig figure { margin: 0; }
 .pfig img { max-width: 100%; height: auto; max-height: 62mm; width: auto; display: block; margin: 0 auto; }
 .pfig figcaption { display: none; }
+/* a picture from another year's version of the question keeps its caption, which says so */
+.pfig .scan.cap figcaption { display: block; }
 .popt { list-style: none; margin: 0; padding: 0; display: grid; gap: 1px; }
 .popt li { display: grid; grid-template-columns: auto 1fr; gap: 6px; align-items: baseline; }
 .L { display: inline-grid; place-items: center; width: 1.55em; height: 1.55em; border: 1px solid var(--ink2); border-radius: 50%; font: 600 .8em var(--f-mono); color: var(--ink2); flex: none; }
