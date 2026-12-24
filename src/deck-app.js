@@ -207,7 +207,13 @@
     var tabs = $('tabs').children;
     for (var i = 0; i < tabs.length; i++) tabs[i].setAttribute('aria-current', i === si ? 'true' : 'false');
   }
-  function setHash(id) { try { if (location.hash !== '#' + id) history.replaceState(null, '', '#' + id); } catch (e) { } }
+  /* The address stays plain, so a bookmark or home-screen icon reopens the deck at the last card, not at the card it was saved on.
+     A link with #<card ID> still opens that card. */
+  function dropHash() { try { if (location.hash) history.replaceState(null, '', location.pathname + location.search); } catch (e) { } }
+  function savePos(id) {
+    LS.set('pos', id);
+    try { if (bc) bc.postMessage({ pos: id }); } catch (e) { }
+  }
   function updateReveal() {
     var it = seq[idx], rv = $('reveal'), q = isQ(it);
     if (it.t === 'c') {
@@ -236,9 +242,7 @@
     $('prev').disabled = idx === 0;
     $('next').disabled = idx === seq.length - 1;
     updateReveal();
-    setHash(it.id);
-    LS.set('pos', it.id);
-    try { if (bc) bc.postMessage({ pos: it.id }); } catch (e) { }
+    savePos(it.id);
   }
   function go(d) {
     var n = Math.max(0, Math.min(seq.length - 1, idx + d));
@@ -319,6 +323,7 @@
     $('vBrowse').setAttribute('aria-pressed', v === 'browse' ? 'true' : 'false');
     if (v === 'browse') {
       renderBrowse();
+      if (window.FLOWS) FLOWS.mount($('blist'));  /* now, not after the scroll below: a chart above the card would push it down */
       var it = seq[idx], si = secIndex(it), el = null;
       if (it.t === 'c' || isQ(it)) el = document.querySelector('#blist [data-id="' + it.id + '"]');
       if (!el && si >= 0) el = document.querySelector('#b-' + S[si].id + ' > header');
@@ -328,6 +333,23 @@
       renderStage();
     }
   }
+
+  /* Browse: the card under the top bar is the place to come back to. 140 = the cards' scroll-margin-top (130px) + 10.
+     It is saved after a 1.5 s stop, or when the page is left. The top of the page does not count: on a phone the bar scrolls away,
+     so students go up there to press a button, not to read. */
+  var scrollT = 0;
+  function saveScroll() {
+    if (view !== 'browse' || $('blist').getBoundingClientRect().top > 140) return;
+    var cards = $('blist').querySelectorAll('.card');
+    for (var i = 0; i < cards.length; i++) {
+      if (cards[i].hidden || cards[i].getBoundingClientRect().bottom <= 140) continue;
+      var k = find(cards[i].getAttribute('data-id'));
+      if (k >= 0 && k !== idx) { idx = k; setTabs(secIndex(seq[k])); savePos(seq[k].id); }
+      return;
+    }
+  }
+  window.addEventListener('scroll', function () { clearTimeout(scrollT); scrollT = setTimeout(saveScroll, 1500); }, { passive: true });
+  window.addEventListener('pagehide', saveScroll);
 
   /* ---------- events ---------- */
   document.addEventListener('click', function (e) {
@@ -360,7 +382,7 @@
     if (it.t === 'c') { var cc = $('stage').querySelector('.concept'); if (!czNext(cc, it.id)) czAll(cc, it.id, false); return; }
     if (isQ(it)) toggleReveal(it.id, $('stage').querySelector('.qcard'));
   });
-  $('vPresent').addEventListener('click', function () { setView('present'); });
+  $('vPresent').addEventListener('click', function () { saveScroll(); setView('present'); });
   $('vBrowse').addEventListener('click', function () { setView('browse'); });
   $('coreOnly').addEventListener('change', function () {
     var cur = seq[idx];
@@ -445,7 +467,7 @@
     var d = e.target;
     if (d && d.classList && d.classList.contains('thx') && view === 'present') { thxOpen = d.open; LS.set('thx', thxOpen); }
   }, true);
-  window.addEventListener('hashchange', function () { jumpTo(location.hash.slice(1)); });
+  window.addEventListener('hashchange', function () { jumpTo(location.hash.slice(1)); dropHash(); });
   /* Take the saved state and redraw the card on screen: another tab saved or reset, or this page is shown again (a frozen or cached
      tab, as on iOS Safari, never got the storage event). Not renderStage: it would write this tab's place over the other tab's. */
   function syncState(raw) {
@@ -468,7 +490,7 @@
   }
   window.addEventListener('storage', function (e) { if (e.key === null || e.key === 'cbdeck:state') syncState(e.newValue); });
   window.addEventListener('pageshow', function (e) { if (e.persisted) shown(); });
-  document.addEventListener('visibilitychange', function () { if (!document.hidden) shown(); });
+  document.addEventListener('visibilitychange', function () { if (document.hidden) saveScroll(); else shown(); });
 
   /* ---------- start ---------- */
   $('tabs').innerHTML = S.map(function (s, si) { return '<button type="button" class="tab" data-sec="' + si + '"><span class="k">' + s.id + '</span>' + s.short + '</button>'; }).join('');
@@ -481,6 +503,7 @@
     $('coreOnly').checked = coreOnly;
     buildSeq();
     var want = location.hash ? location.hash.slice(1) : (data.pos || LS.get('pos', 'start'));
+    dropHash();
     var k = find(want); idx = k >= 0 ? k : 0;
     setView(data.view || LS.get('view', 'present'));
   }
